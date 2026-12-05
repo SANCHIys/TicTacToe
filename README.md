@@ -50,20 +50,18 @@ Working on this project helped us explore:
 - Java programming fundamentals.
 - GUI development and user interaction.
 - Game logic and conditional statements.
-- Randomized computer moves.
+- Randomised computer moves.
 - Debugging and collaborative development.
 - Understanding and adapting ideas from existing learning resources.
 
 ## 👩‍💻 Contributors
 
-- **Sanchi Sharma** — [GitHub](https://github.com/SANCHIys)
-- **Gayatri Donode** — Add GitHub profile link if available.
+- **Sanchi Sharma** — https://github.com/SANCHIys
+- **Gayatri Donode** — https://github.com/pascofire
 
 ## 📖 References and Acknowledgements
 
 This project was developed using an existing YouTube tutorial as a learning reference.
-
-We also acknowledge the original repository from which this GitHub repository was forked: [pascofire/TicTacToe](https://github.com/pascofire/TicTacToe).
 
 ## 💜 About
 
